@@ -77,7 +77,7 @@ class Car extends Vehicle {
         super(plate, owner);
     }
     @Override public String getType()        { return "Car"; }
-    @Override public double getRatePerHour() { return 20.0; }
+    @Override public double getRatePerHour() { return 25.0; }
 }
 
 class Bike extends Vehicle {
@@ -188,7 +188,7 @@ class ParkingLot {
     public void displayRates() {
         System.out.println("\n=========== PARKING RATES ===========");
         System.out.println("Bike  : Rs. 10 / hour");
-        System.out.println("Car   : Rs. 20 / hour");
+        System.out.println("Car   : Rs. 25 / hour");
         System.out.println("Truck : Rs. 40 / hour + Rs. 50 heavy-vehicle surcharge");
         System.out.println("(Minimum billing: 1 hour)");
     }
