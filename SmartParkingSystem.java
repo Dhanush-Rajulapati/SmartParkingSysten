@@ -77,7 +77,7 @@ class Car extends Vehicle {
         super(plate, owner);
     }
     @Override public String getType()        { return "Car"; }
-    @Override public double getRatePerHour() { return 20.0; }
+    @Override public double getRatePerHour() { return 25.0; }
 }
 
 class Bike extends Vehicle {
